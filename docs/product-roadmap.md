@@ -8,6 +8,10 @@
 
 MwalimuLens helps educators interpret longitudinal learning evidence while reserving consequential decisions for a human teacher. The application should be usable in schools with constrained connectivity and modest computing resources, without assuming one score defines a learner.
 
+A distinct [commercial-platform implementation roadmap](platform/roadmap.md) is
+proposed for the education and careers business. Its milestones and acceptance
+criteria do not replace this teacher-agent roadmap or authorise real-learner use.
+
 ## Current functionality
 
 The teacher-facing [Learner Progress Review](teacher-workspace.md) provides an assessment trend, chronological evidence, supporting and contradictory observations, uncertainty, an explicit review question and a browser-based human decision workflow. Approve, revise and reject decisions require confirmation and are persisted with the local audit record.

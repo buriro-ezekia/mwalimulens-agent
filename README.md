@@ -19,6 +19,14 @@ baseline, its verification evidence and release scope. Source releases use `main
 development continues on `product-development`. The released baseline is a
 synthetic-only local prototype.
 
+## Proposed commercial platform
+
+A separate [commercial-platform planning baseline](docs/platform/README.md) covers
+MwalimuLens Academy, Store, Careers, Media, Ads and AI. It is a proposal, not a
+release or deployment of those functions. The existing teacher workspace remains
+restricted to fictional data and the private, human-reviewed workflow described
+below.
+
 ## What the workspace provides
 
 The Learner Progress Review workspace presents the current finding, its supporting

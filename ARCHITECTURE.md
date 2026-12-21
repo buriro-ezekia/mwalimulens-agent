@@ -6,6 +6,10 @@ MwalimuLens is a bounded teacher decision-support agent for longitudinal learner
 The agent may retrieve, compare and summarise evidence, but the teacher retains authority over
 consequential interpretation and profile changes.
 
+The separate [proposed commercial-platform architecture](docs/platform/architecture.md)
+plans the future education and recruitment business without changing the existing
+teacher-agent runtime, data or approval boundaries described here.
+
 ## System flow
 
 | Entry path | Evidence and proposal | Result |
