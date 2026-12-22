@@ -1,8 +1,8 @@
 # MwalimuLens commercial platform — planning baseline
 
-**Date:** 21 December 2026  
-**Status:** proposed architecture and implementation plan; not a deployed service  
-**Planning baseline:** `product-development` at `06f7e9046e88a6372b9ae7de5b460ddc296b4ef7`
+- **Date:** 21 December 2026
+- **Status:** proposed architecture and implementation plan; not a deployed service
+- **Planning baseline:** `product-development` at `06f7e9046e88a6372b9ae7de5b460ddc296b4ef7`
 
 ## Vision and scope
 
